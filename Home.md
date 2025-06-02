@@ -2,7 +2,7 @@
 <img src="https://cdn.discordapp.com/icons/805335928289624074/a_927dfe90d7d14c3f0af3d9d9f30d4226.gif?size=1024" width="100" height="100"> </img> 
   
 # VR-Cat
-[Terms of Service](https://github.com/User25514/VR-Cat/wiki/Terms-of-Service)    |  [Privacy Policy](https://github.com/User25514/VR-Cat/wiki/VRCat-Privacy-Policy)
+[Terms of Service](https://github.com/User25514/VR-Cat/blob/main/ToS.md)    |  [Privacy Policy](https://github.com/User25514/VR-Cat/blob/main/Privacy.md)
 :-------------------------:|:-------------------------:
   
 <br>
@@ -21,6 +21,8 @@ VRCat will spawn these channels:
 
 <img src="https://github.com/User25514/VR-Cat/blob/main/ExamplePicture/VRCatChannelSpawnExample.png" width="316" height="226"> </img>
 # Commands:
+## `/verify`
+Allows Discord users to link their VRChat 18+ badge, allowing them to receive roles and verify in all servers that use VR-Cat.
 ## `/ban`
 Ban does as it says; when you provide a VRChat user's ID, it will ban the user from your group. 
 ## `/unban`
